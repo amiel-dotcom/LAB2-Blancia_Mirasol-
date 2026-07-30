@@ -1,24 +1,25 @@
-import React from 'react';
-import logo from './logo.svg';
-
+import ProductGrid from './components/ProductGrid';
+import Filters from './components/Filters';
+import './App.css';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <main className="app-main">
+        <section className="hero">
+          <h1>Product Catalog</h1>
+          <p>Browse available products and add items to your cart.</p>
+        </section>
+
+        <div className="app-layout">
+          <aside className="app-sidebar">
+            <Filters />
+          </aside>
+          <section className="app-content">
+            <ProductGrid />
+          </section>
+        </div>
+      </main>
     </div>
   );
 }
