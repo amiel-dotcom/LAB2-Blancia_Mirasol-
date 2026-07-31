@@ -1,4 +1,4 @@
-import { useAppState } from './state/AppStateContext';
+import { useAppState } from '../src/components/state/AppStateContext';
 import type { Product } from '../src/types';
 
 interface ProductCardProps {
