@@ -10,7 +10,7 @@ function App() {
       <Header />
       <main className="app-main">
         <section className="hero">
-          <h1>Product Catalog</h1>
+          <h1>GEARHUB</h1>
           <p>Browse available products and add items to your cart.</p>
         </section>
 

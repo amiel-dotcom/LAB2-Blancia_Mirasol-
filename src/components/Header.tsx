@@ -8,7 +8,16 @@ export default function Header() {
 
   return (
     <header className="header">
-      <span className="logo-text">GearHub</span>
+      <span className="logo-text">GEARHUB</span>
+
+      <label className="header-search">
+        <span>Search products</span>
+        <input
+          type="search"
+          value={state.filters.searchQuery}
+          onChange={(event) => dispatch({ type: 'SET_SEARCH_QUERY', payload: event.target.value })}
+        />
+      </label>
 
       <button className="cart-icon-button" onClick={() => dispatch({ type: TOGGLE_CART })}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

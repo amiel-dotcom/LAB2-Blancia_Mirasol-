@@ -3,20 +3,12 @@ import type { State } from '../types';
 
 export default function Filters() {
   const { state, dispatch } = useAppState();
+  const categories = Array.from(new Set(state.products.map((product) => product.category))).sort((a, b) =>
+    a.localeCompare(b),
+  );
 
   return (
     <div className="filters">
-      <h3>Filters</h3>
-
-      <label>
-        Search:
-        <input
-          type="text"
-          value={state.filters.searchQuery}
-          onChange={(event) => dispatch({ type: 'SET_SEARCH_QUERY', payload: event.target.value })}
-        />
-      </label>
-
       <label>
         Category:
         <select
@@ -24,9 +16,11 @@ export default function Filters() {
           onChange={(event) => dispatch({ type: 'SET_CATEGORY', payload: event.target.value })}
         >
           <option value="all">All</option>
-          <option value="Audio">Audio</option>
-          <option value="Peripherals">Peripherals</option>
-          <option value="Accessories">Accessories</option>
+          {categories.map((category) => (
+            <option key={category} value={category}>
+              {category}
+            </option>
+          ))}
         </select>
       </label>
 
