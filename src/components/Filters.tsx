@@ -9,6 +9,8 @@ export default function Filters() {
 
   return (
     <div className="filters">
+      <h2>Explore</h2>
+
       <label>
         Category:
         <select
@@ -50,6 +52,8 @@ export default function Filters() {
           <option value="title">Title</option>
         </select>
       </label>
+
+      <p className="filters-help">Help Center</p>
     </div>
   );
 }
