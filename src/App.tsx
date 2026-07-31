@@ -1,10 +1,13 @@
 import ProductGrid from './components/ProductGrid';
 import Filters from './components/Filters';
+import CartDrawer from './components/CartDrawer';
+import Header from './components/Header';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
+      <Header />
       <main className="app-main">
         <section className="hero">
           <h1>Product Catalog</h1>
@@ -20,6 +23,8 @@ function App() {
           </section>
         </div>
       </main>
+
+      <CartDrawer />
     </div>
   );
 }

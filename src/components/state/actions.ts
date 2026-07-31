@@ -1,4 +1,4 @@
-import type { Product, State } from '../../src/types';
+import type { Product, State } from "../../types";
 
 export const LOAD_PRODUCTS = 'LOAD_PRODUCTS';
 export const SET_SEARCH_QUERY = 'SET_SEARCH_QUERY';

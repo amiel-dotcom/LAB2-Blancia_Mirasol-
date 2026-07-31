@@ -10,7 +10,7 @@ export const initialState: State = {
     maxPrice: 100000,
     sortBy: 'default',
   },
-  isCartOpen: false,
+  isCartOpen: true,
 };
 
 export function appStateReducer(state: State, action: Action): State {
