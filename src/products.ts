@@ -14,7 +14,7 @@ export const productCatalog: Product[] = [
     name: 'LBJ Speaker',
     category: 'Sounds & Audio',
     price: 67.0,
-    image: ',https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlg1879IBlzHnae4IpYWKtDG3XMvlZWtg-sSVphgsNyw&s=10', 
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlg1879IBlzHnae4IpYWKtDG3XMvlZWtg-sSVphgsNyw&s=10', 
     inStock: true,
   },
   {
