@@ -34,10 +34,11 @@ A single-page React app for browsing tech accessories, filtering products, manag
 
 3. Start the development server
 ```bash
-   npm run dev
+   npm start
+   
 ```
 
-4. Open your browser and go to: http://localhost:5173
+4. Open your browser and go to: http://localhost:3000
 
 ## Authors
 
